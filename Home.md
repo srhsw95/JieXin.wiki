@@ -1,1 +1,2 @@
-Welcome to the JieXin wiki!
+用户:daydayfuck 密码:123456
+附件为所有涉及到的表 以及表数据
